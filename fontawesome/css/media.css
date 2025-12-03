@@ -1,0 +1,301 @@
+/*Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+
+/*header start*/
+body {
+    padding-top: 69px;
+}
+	header {
+    padding: 0px 0;
+}
+	.manu ul li a {
+    font-size: 20px !important;
+    padding: 4px 0px !important;
+    text-align: right;
+}
+/*header end*/
+
+/*slider start*/
+
+.slider {
+    padding: 15px 0 50px 0;
+}
+
+  .c_ind {
+    bottom: -45px;
+}
+.c_ind [data-bs-target] {
+    width: 13px;
+    height: 13px;
+}
+  .c_text {
+    text-align: center;
+    margin-top: 0px;
+    }
+
+  .c_text h1 {
+    font-size: 25px;
+}
+.c_text h2 {
+    margin: 10px 0;
+    font-size: 19px;
+}
+.c_text p {
+    margin-bottom: 20px;
+}
+.s_icon{
+   text-align: center;
+}
+
+/*slider end*/
+
+/*fuature start*/
+.feature {
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+.f_h1 {
+    font-size: 25px;
+}
+.f_p {
+    font-size: 17px;
+    line-height: 0px;
+}
+
+/*2nd row*/
+.row_2nd {
+    padding-top: 50px;
+}
+.icon i {
+    margin-top: 0px;
+    font-size: 35px;
+}
+.text {
+    text-align: center;
+}
+.text h2 {
+    
+    font-size: 22px;
+}
+.text p {
+    margin: 0px;
+    line-height: 23px;
+}
+/*fuature end*/
+/*contact start*/
+.contact {
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+.c_from {
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.c_input {
+    height: 40px;
+    text-align: center;
+}
+.submit {
+    margin-top: 10px;
+    height: 40px;
+}
+.c_icon {
+    margin-top: 20px;
+}
+.c_icon li {
+    margin-right: 10px !important;
+}
+.c_icon li i {
+    font-size: 38px;
+}
+.footer {
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+.f_1 address{
+     text-align: center;
+}
+.f_2{
+      padding-top: 20px;
+}
+.f_2 p {
+    text-align: center;
+}
+}
+
+
+/*Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+/*header start*/
+	.manu ul li a {
+    font-size: 20px !important;
+    padding: 4px 0px !important;
+    text-align: right;
+}
+	
+/*header end*/
+
+/*slider start*/
+.slider {
+    padding: 15px 0 50px 0;
+}
+
+  .c_ind {
+    bottom: -45px;
+}
+.c_ind [data-bs-target] {
+    width: 13px;
+    height: 13px;
+}
+  .c_text {
+     text-align: center;
+    margin-top: 0px;
+    }
+
+  .c_text h1 {
+    font-size: 25px;
+}
+.c_text h2 {
+    margin: 10px 0;
+    font-size: 19px;
+}
+.c_text p {
+    margin-bottom: 20px;
+}
+.s_icon{
+   text-align: center;
+}
+.s_icon ul li i {
+    font-size: 35px;
+}
+/*slider end*/
+
+/*fuature start*/
+.feature {
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+.f_h1 {
+    font-size: 25px;
+}
+.f_p {
+    font-size: 17px;
+    line-height: 0px;
+}
+/*2nd row*/
+.row_2nd {
+    padding-top: 70px;
+}
+.icon i {
+    margin-top: 0px;
+    font-size: 45px;
+}
+.text {
+    text-align: center;
+}
+.text h2 {
+    
+    font-size: 20px;
+}
+.text p {
+    margin: 0px;
+    line-height: 23px;
+}
+/*fuature end*/
+
+/*contact start*/
+.contact {
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+.c_from {
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.c_input {
+    height: 40px;
+    text-align: center;
+}
+.submit {
+    margin-top: 15px;
+    height: 40px;
+
+}
+.c_icon {
+    margin-top: 20px;
+}
+.c_icon li {
+    margin-right: 10px !important;
+}
+.c_icon li i {
+    font-size: 38px;
+}
+.footer {
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+.f_1 address{
+     text-align: center;
+}
+.f_2{
+      padding-top: 20px;
+}
+.f_2 p {
+    text-align: center;
+}
+}
+
+
+/*Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+/*header start*/
+	.manu ul li a {
+    padding: 4px 0px !important;
+    text-align: right;
+}
+/*header end*/
+
+/*slider start*/
+   .c_text {
+    margin-top: 60px;
+}
+/*slider end*/
+
+/*feature start*/
+ .feature {
+    padding-top: 80px;
+    padding-bottom: 100px;
+}
+.row_2nd {
+    padding-top: 70px;
+}
+/*feature end*/
+
+/*contact start*/
+.contact {
+    padding-top: 70px;
+    padding-bottom: 90px;
+}
+.submit {
+    margin-top: 15px;
+}
+/*row 3rd*/
+.footer {
+    padding-top: 20px;
+}
+
+
+
+}
+
+/*Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+
+/*Extra Large devices (desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) {}
+
+/*ExtraExtra  large devices (large desktops, 1400px and up)*/
+@media (min-width: 1400px) {}
